@@ -1,1 +1,0 @@
-The name of our company is LifeLens
