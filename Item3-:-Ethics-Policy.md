@@ -1,4 +1,3 @@
-(please keep these section/sub-section names exactly to facilitate peer reviewing).
 # A. Core Items  
 
 Transparency, privacy protection, and equitable access to its services are concentrated on by the ethics policy of Life Lens and are guaranteed. User interactions and technology development guide all company operations with these principles. The ethics policy includes core items and these are important.
