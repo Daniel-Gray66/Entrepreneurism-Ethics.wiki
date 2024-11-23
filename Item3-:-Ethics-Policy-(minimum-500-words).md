@@ -5,12 +5,24 @@ Transparency, privacy protection, and equitable access to its services are conce
 
 **1: Transparency in Data Usage**
 > Life Lens promises to be completely open about how it collects and processes and shares data. The app will inform users and photographed strangers about its functionalities and the types of data it processes and the sources of public records it accesses. Whenever a photograph triggers data retrieval, we will send notifications and people can review it or opt out of displaying their information.
+
+***
+
 **2: Privacy Protection**
 > Life Lens recognizes the sensitivity of facial recognition technology and access to public information. The company will strictly adhere to privacy regulations such as GDPR and CCPA so that it guarantees that data is only accessed and processed within legal bounds. The app will provide opt-out options and use strong anonymization methods to protect the identities of people who choose not to participate.
+
+***
+
 **3: Ethical AI Deployment**
 > The Life Lens AI team will design algorithms that avoid biases and guarantee fairness for all demographics. To guarantee that discriminatory outcomes are avoided, we will actively collect varied datasets during training and we will also conduct regular audits to evaluate the AI’s performance across different population groups.
+
+***
+
 **4: Accountability to Stakeholders**
 > Life Lens holds accountability to all its stakeholders and users and photographed strangers and law enforcement agencies. The company will create an independent Ethics Board to oversee operations and resolve disputes and guarantee compliance with the ethics policy. Complaints will be reviewed and the technology will be guaranteed to adjust with its purpose of improving personal safety by this board.
+
+***
+
 **5: Equity in Access**
 > Equitable access to the app is targeted to be provided by Life Lens. Affordable pricing models are offered and collaboration with community organizations is done to support marginalized groups, and exclusion of any demographic from the benefits of the technology is guaranteed.
 
