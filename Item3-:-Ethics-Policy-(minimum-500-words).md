@@ -47,6 +47,6 @@ Life Lens proposes creating a specialized Ethics Board that includes people with
 ***
 
 **Why this Board was Chosen**
-Brad Smith and Kate Crawford offer wide-ranging experience in AI ethics and privacy and this experience is directly relevant to the challenges Life Lens faces in handling facial recognition and sensitive data responsibly. Their global recognition as ethical leaders in technology builds credibility and provides understanding to develop a strong framework for privacy protection and transparency. Shawn Henry combines his practical knowledge of cybersecurity and their expertise to guarantee Life Lens meets the highest standards of data protection. This board provides visionary leadership and ethical accountability and technical security expertise to uphold the company’s mission and ethics policy.
+> Brad Smith and Kate Crawford offer wide-ranging experience in AI ethics and privacy and this experience is directly relevant to the challenges Life Lens faces in handling facial recognition and sensitive data responsibly. Their global recognition as ethical leaders in technology builds credibility and provides understanding to develop a strong framework for privacy protection and transparency. Shawn Henry combines his practical knowledge of cybersecurity and their expertise to guarantee Life Lens meets the highest standards of data protection. This board provides visionary leadership and ethical accountability and technical security expertise to uphold the company’s mission and ethics policy.
 
 
