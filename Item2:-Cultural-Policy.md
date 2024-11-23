@@ -1,4 +1,4 @@
-# Item 2 : Cultural Policy (minimum 300 words)
+# Item 2 : Cultural Policy 
 > 
 
 ### A. Core Values 
