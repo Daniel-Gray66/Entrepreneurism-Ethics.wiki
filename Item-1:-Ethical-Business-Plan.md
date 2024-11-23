@@ -13,7 +13,7 @@ We also recognize the potential of our service beyond personal safety. For examp
 
 At Life Lens, we are committed to working alongside federal agencies to ensure our service complies with all legal and ethical standards. By offering this resource, we aim to transform the way people navigate interactions with strangers, fostering a world where everyone feels safer and more informed in their daily lives.
 
-# C.Strategy with Ethical Impacts AND Ethical Safeguards 
+# C. Strategy with Ethical Impacts AND Ethical Safeguards 
 ## C.1: OKRs:
 Life Lens aims to achieve an 85% accuracy rate in providing correct public information about photographed individuals. We acknowledge that some people may resemble others, which could lead to incorrect information being accessed. To address this, users will be able to view a publicly available photo of the identified person to confirm if the retrieved information matches the individual they photographed. Additionally, we aim to reduce identification errors to less than 15% by the end of Q3 through software enhancements and user feedback.
 
