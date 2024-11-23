@@ -1,4 +1,4 @@
-# A.Company's Name 
+# A. Company's Name 
 The name of our company is life lens.
 
 # B. Long-Term Vision Statement.
