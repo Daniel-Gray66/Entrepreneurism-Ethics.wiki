@@ -27,7 +27,6 @@ Transparency, privacy protection, and equitable access to its services are conce
 > Equitable access to the app is targeted to be provided by Life Lens. Affordable pricing models are offered and collaboration with community organizations is done to support marginalized groups, and exclusion of any demographic from the benefits of the technology is guaranteed.
 
 # B. Board 
-List 3 real people (maybe tech leaders) that you want on your board, a brief bio, AND why you chose them for the board. (write in full paragraphs not bullets). ALL members should have some experience in the tech sector of your company (e.g. cybersecurity or say gaming). AT LEAST 2 must be experts/have significant experience in ethics DIRECTLY related to your company's tech sector.
 
 Life Lens proposes creating a specialized Ethics Board that includes people with important expertise in technology, privacy law and ethics to guarantee adherence to its ethics policy. The board members are:
 
